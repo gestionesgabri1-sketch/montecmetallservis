@@ -17,4 +17,4 @@ Abre `index.html` directamente en un navegador o desde la app Archivos; no requi
 
 - El HTML incorpora los estilos y el comportamiento de la primera vista, por lo que no hay CSS, fuentes, imágenes ni JavaScript externo en la ruta crítica del renderizado.
 - `_headers` permite reutilizar el documento durante 10 minutos y sirve los recursos estáticos con una caché de un año. Al actualizar un CSS, JavaScript, fuente o imagen con `immutable`, publícalo con un nombre versionado (por ejemplo, `app.20261121.js`) y actualiza su referencia.
-- Activa Brotli o gzip en el CDN/hosting y publica el dominio definitivo sin redirecciones encadenadas. Estas dos opciones son de infraestructura: no pueden forzarse desde los archivos del sitio.
+- Cloudflare Pages sirve Brotli o gzip automáticamente. Mantén el dominio definitivo sin redirecciones encadenadas; esa parte se configura en Cloudflare.
