@@ -1,0 +1,17 @@
+# MONTEC Metalservis
+
+> MONTEC Metalservis ofrece servicios industriales de metal, mecánica y electricidad para empresas e instalaciones industriales.
+
+## Sitio web
+
+- [Inicio](https://montecmetalservis.com/): presentación de los servicios de montaje, mantenimiento, soldadura, fabricación metálica e intervenciones eléctricas.
+
+## Contacto
+
+- [Correo electrónico](mailto:montecsl@outlook.com): montecsl@outlook.com
+
+## Notas para agentes
+
+- El sitio es una página informativa estática en español.
+- No hay formularios, cuentas de usuario, analítica ni servicios de IA disponibles.
+- Para solicitar un presupuesto o información, utiliza el enlace de correo electrónico.

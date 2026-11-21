@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#080a0d" />
     <meta name="description" content="MONTEC Metalservis: soluciones de metal, mecánica y electricidad para la industria." />
+    <link rel="alternate" type="text/markdown" title="LLMs.txt" href="/llms.txt" />
+    <link rel="ai-catalog" type="application/ai-catalog+json" href="/.well-known/ai-catalog.json" />
     <title>MONTEC · Metalservis</title>
     <!-- Estilos incluidos para que este único archivo funcione también desde Archivos en iOS y Android. -->
     <style>
@@ -31,10 +33,12 @@
         <span>MONTEC<span class="brand-dot">.</span></span>
         <small>METALSERVIS</small>
       </a>
-      <a class="button button-header" href="#contacto">Contactar</a>
+      <nav aria-label="Navegación principal">
+        <a class="button button-header" href="#contacto">Contactar</a>
+      </nav>
     </header>
 
-    <main id="contenido">
+    <main id="contenido" tabindex="-1">
       <section class="hero" id="inicio" aria-labelledby="hero-title">
         <div class="hero-lines" aria-hidden="true"></div>
         <div class="section-inner hero-content">
@@ -106,7 +110,7 @@
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="site-footer" aria-label="Información del sitio">
       <p>© 2026 MONTEC Metalservis</p>
       <p>montecmetalservis.com</p>
       <div class="footer-links">
@@ -115,10 +119,10 @@
       </div>
     </footer>
 
-    <section class="cookie-panel" id="cookie-panel" role="dialog" aria-modal="true" aria-labelledby="cookie-title" hidden>
+    <section class="cookie-panel" id="cookie-panel" role="dialog" aria-modal="true" aria-labelledby="cookie-title" aria-describedby="cookie-description" hidden>
       <div class="cookie-content">
         <h2 id="cookie-title">Tu privacidad</h2>
-        <p>Usamos solo el almacenamiento necesario para recordar tu elección sobre cookies. Las cookies analíticas o de marketing no se activan sin tu consentimiento.</p>
+        <p id="cookie-description">Usamos solo el almacenamiento necesario para recordar tu elección sobre cookies. Las cookies analíticas o de marketing no se activan sin tu consentimiento.</p>
         <div class="cookie-actions">
           <button class="button button-secondary" type="button" data-cookie-choice="necessary">Rechazar opcionales</button>
           <button class="button" type="button" data-cookie-choice="all">Aceptar</button>
@@ -127,11 +131,11 @@
       </div>
     </section>
 
-    <section class="modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title" hidden>
+    <section class="modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title" aria-describedby="privacy-description" hidden>
       <div class="modal-content">
         <button class="modal-close" type="button" aria-label="Cerrar" data-close-modal>×</button>
         <h2 id="privacy-title">Privacidad y cookies</h2>
-        <p>Este sitio no incorpora analítica, publicidad ni formularios que recopilen datos. El contacto se realiza mediante tu aplicación de correo.</p>
+        <p id="privacy-description">Este sitio no incorpora analítica, publicidad ni formularios que recopilen datos. El contacto se realiza mediante tu aplicación de correo.</p>
         <p>Antes de publicar, el titular debe completar esta política con su identidad fiscal, contacto, tratamiento de datos, encargados y plazos de conservación. Si se añaden herramientas externas, deberán declararse aquí y permanecer bloqueadas hasta que exista consentimiento.</p>
         <button class="button button-secondary" type="button" data-close-modal>Cerrar</button>
       </div>
