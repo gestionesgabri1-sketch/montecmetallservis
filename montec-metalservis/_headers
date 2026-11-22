@@ -35,6 +35,14 @@
 /llms.txt
   Cache-Control: public, max-age=600, stale-while-revalidate=86400
 
+/robots.txt
+  Cache-Control: public, max-age=600, stale-while-revalidate=86400
+
+/sitemap.xml
+  ! Content-Type
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=600, stale-while-revalidate=86400
+
 /.well-known/ai-catalog.json
   ! Content-Type
   Content-Type: application/ai-catalog+json; charset=utf-8
