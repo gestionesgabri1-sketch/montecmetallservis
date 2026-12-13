@@ -19,3 +19,9 @@ Abre `index.html` directamente en un navegador o desde la app Archivos; no requi
 - `_headers` permite reutilizar el documento durante 10 minutos y sirve los recursos estáticos con una caché de un año. Al actualizar un CSS, JavaScript, fuente o imagen con `immutable`, publícalo con un nombre versionado (por ejemplo, `app.20261121.js`) y actualiza su referencia.
 - Cloudflare Pages sirve Brotli o gzip automáticamente. Mantén el dominio definitivo sin redirecciones encadenadas; esa parte se configura en Cloudflare.
 - `robots.txt` permite el rastreo y declara el sitemap canónico en `https://montecmetalservis.com/sitemap.xml`. Registra esa misma URL en Google Search Console.
+
+## Galería de trabajos y teléfonos de contacto
+
+- Estilos y comportamiento en `galeria.20261213.css` y `galeria.20261213.js` (archivos externos con nombre versionado; no alteran los hashes CSP de los bloques incrustados de `index.html`).
+- Imágenes en `img/` (WebP). Para añadir una foto: copiarla a `img/` con nombre versionado y duplicar un `<li>` de `.gallery-grid` en `index.html`; el visor ampliado la detecta solo.
+- Los teléfonos están en `.contact-phones` (enlaces `tel:`).
