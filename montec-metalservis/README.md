@@ -1,6 +1,6 @@
 # MONTEC Metalservis
 
-Landing estática reconstruida a partir de las capturas móviles entregadas. `index.html` es autónomo: incluye sus estilos y comportamiento para poder abrirse directamente desde Archivos en Android o iOS.
+Sitio estático de MONTEC Metalservis. La portada está en `index.html`; las páginas indexables de empresa, servicios, galería y contacto están en sus directorios respectivos.
 
 ## Ejecutar localmente
 
@@ -25,3 +25,13 @@ Abre `index.html` directamente en un navegador o desde la app Archivos; no requi
 - Estilos y comportamiento en `galeria.20261213.css` y `galeria.20261213.js` (archivos externos con nombre versionado; no alteran los hashes CSP de los bloques incrustados de `index.html`).
 - Imágenes en `img/` (WebP). Para añadir una foto: copiarla a `img/` con nombre versionado y duplicar un `<li>` de `.gallery-grid` en `index.html`; el visor ampliado la detecta solo.
 - Los teléfonos están en `.contact-phones` (enlaces `tel:`).
+
+## URLs indexables
+
+- Portada: https://montecmetalservis.com/
+- Empresa: https://montecmetalservis.com/nosotros/
+- Servicios: https://montecmetalservis.com/servicios/
+- Galería: https://montecmetalservis.com/galeria/
+- Contacto: https://montecmetalservis.com/contacto/
+
+Cada página define su canonical y aparece en `sitemap.xml`. Mantén las rutas internas actualizadas al añadir páginas.
